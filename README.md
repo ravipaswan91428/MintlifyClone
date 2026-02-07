@@ -1,4 +1,4 @@
-#
+# Please make your display in 80% ZOOM OUT for best experience
 ## MintlifyClone
 
 A static **Mintlify-inspired website clone** built using HTML and CSS.
@@ -7,7 +7,7 @@ This project replicates the user interface and layout of the official Mintlify d
 
 ---
 
-### 🔍 Table of Contents
+### Table of Contents
 
 - **About the Project**  
 - **Features**  
@@ -23,9 +23,7 @@ This project replicates the user interface and layout of the official Mintlify d
 
 ### About the Project
 
-This repository contains a simple frontend clone of the Mintlify documentation site. The goal of this project is to replicate look and feel of the original site’s UI, including layout, navigation, and style.
-
-> Mintlify itself is a next-generation documentation platform designed for modern teams and Git-based docs workflows. :contentReference[oaicite:1]{index=1}
+This repository contains a simple frontend clone of the Mintlify documentation site. The goal of this project is to replicate look and feel of the original site’s UI, including layout and style.
 
 ---
 
